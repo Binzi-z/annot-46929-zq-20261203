@@ -1,0 +1,26 @@
+{
+  "rule": "different values on each edge",
+  "values": [
+    0,
+    1
+  ],
+  "relations": [
+    {
+      "from": "top",
+      "to": "legs"
+    },
+    {
+      "from": "legs",
+      "to": "drawer"
+    },
+    {
+      "from": "drawer",
+      "to": "top"
+    }
+  ],
+  "groups": [
+    "top",
+    "legs",
+    "drawer"
+  ]
+}
